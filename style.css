@@ -46,6 +46,12 @@ dd { margin: .15rem 0 0; color: var(--muted); }
 .two-col { display: grid; grid-template-columns: 1fr minmax(0, 14rem); gap: 2rem; align-items: start; }
 figure { margin: 2.6rem 0 0; }
 figure img { width: 100%; height: auto; border-radius: 6px; display: block; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 2rem; }
+.photos figure { margin: 0; max-width: none; }
+.photos .wide { grid-column: 1 / -1; }
+.photos .wide img { max-width: 800px; margin: 0 auto; }
+figcaption { margin-top: .4rem; color: var(--muted); font-size: .88rem; line-height: 1.4; }
+figure img.second { margin-top: 1rem; }
 .bio { background: var(--accent-soft); padding: .9rem 1.1rem; border-radius: 6px; }
 
 footer { margin-top: 4rem; padding-bottom: 2rem; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
@@ -57,5 +63,6 @@ footer { margin-top: 4rem; padding-bottom: 2rem; color: var(--muted); font-size:
   .intro, .two-col { grid-template-columns: 1fr; }
   .intro .portrait { max-width: 15rem; }
   figure { max-width: 14rem; margin-top: 0; }
+  .photos { grid-template-columns: 1fr; }
   h1 { font-size: 2rem; }
 }
